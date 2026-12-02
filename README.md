@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Flat Medical develops innovative medical devices such as the EpiFaith Smart Syringe and CV Syringe, aiming to improve epidural placement and venous catheterization. The company provides detailed product information, regulatory resources, and support through its website. It operates globally with offices in Austin, TX, Taiwan, and the Netherlands, and offers demos, contact options, and a blog with news and events.
+Flat Medical develops innovative medical devices focused on epidural procedures, notably the EpiFaith® Smart Syringe and EpiFaith CV Syringe. The company aims to improve safety and efficiency for physicians by providing visual confirmation during epidural placement, reducing complications such as wet taps and post‑dural puncture headaches. Based in Austin, TX with additional offices in Taiwan, Europe, and the Netherlands, Flat Medical serves a global market of anesthesiologists and pain specialists, offering products, regulatory support, and distributor partnerships.
 
-**Areas:** Medical Devices · Healthcare · Innovation · Epidural · Medical Technology
+**Areas:** Medical Devices · Anesthesiology · Healthcare · Medical Technology · Company
 
 ## Flatmedical on APIs.io
 
